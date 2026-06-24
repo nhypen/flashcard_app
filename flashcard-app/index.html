@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flashcard App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Flashcard App</h1>
+    <p class="subtitle">Kliknij kartę, aby zobaczyć odpowiedź</p>
+
+    <section class="flashcard-section">
+      <div class="flashcard" id="flashcard">
+        <div class="card-inner">
+          <div class="card-front">
+            <h2>Pytanie</h2>
+            <p id="questionText"></p>
+          </div>
+
+          <div class="card-back">
+            <h2>Odpowiedź</h2>
+            <p id="answerText"></p>
+          </div>
+        </div>
+      </div>
+
+      <p id="counter" class="counter"></p>
+
+      <div class="buttons">
+        <button id="prevBtn">Poprzednia</button>
+        <button id="nextBtn">Następna</button>
+        <button id="deleteBtn" class="delete">Usuń</button>
+      </div>
+    </section>
+
+    <section class="form-section">
+      <h2>Dodaj nową fiszkę</h2>
+
+      <form id="flashcardForm">
+        <input
+          type="text"
+          id="questionInput"
+          placeholder="Wpisz pytanie"
+          required
+        />
+
+        <input
+          type="text"
+          id="answerInput"
+          placeholder="Wpisz odpowiedź"
+          required
+        />
+
+        <button type="submit">Dodaj fiszkę</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,159 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #dfffe2, #f4fff5);
+  color: #1f3b24;
+  min-height: 100vh;
+}
+
+.container {
+  width: 90%;
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 40px 0;
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 5px;
+  color: #236b2f;
+}
+
+.subtitle {
+  margin-bottom: 30px;
+  color: #4d704f;
+}
+
+.flashcard-section {
+  margin-bottom: 40px;
+}
+
+.flashcard {
+  width: 100%;
+  height: 260px;
+  perspective: 1000px;
+  cursor: pointer;
+  margin-bottom: 15px;
+}
+
+.card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.7s;
+  transform-style: preserve-3d;
+}
+
+.flashcard.flipped .card-inner {
+  transform: rotateY(180deg);
+}
+
+.card-front,
+.card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 20px;
+  backface-visibility: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 30px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.card-front {
+  background: #ffffff;
+  border: 3px solid #6edb7b;
+}
+
+.card-back {
+  background: #236b2f;
+  color: white;
+  transform: rotateY(180deg);
+}
+
+.card-front h2,
+.card-back h2 {
+  margin-bottom: 15px;
+}
+
+.card-front p,
+.card-back p {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.counter {
+  font-weight: bold;
+  margin: 10px 0 20px;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+button {
+  border: none;
+  background: #3aa64a;
+  color: white;
+  padding: 12px 18px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #2f8a3d;
+}
+
+button.delete {
+  background: #d9534f;
+}
+
+button.delete:hover {
+  background: #b93b37;
+}
+
+.form-section {
+  background: white;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+input {
+  padding: 14px;
+  border: 2px solid #b9e8bd;
+  border-radius: 10px;
+  font-size: 16px;
+}
+
+input:focus {
+  outline: none;
+  border-color: #3aa64a;
+}
+
+@media (max-width: 500px) {
+  .buttons {
+    flex-direction: column;
+  }
+
+  .card-front p,
+  .card-back p {
+    font-size: 20px;
+  }
+}
